@@ -1,0 +1,9 @@
+{
+  "name": "agent-browser-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for agent-browser",
+  "dependencies": {
+    "biome-config-resolver": "2.0.5"
+  }
+}
